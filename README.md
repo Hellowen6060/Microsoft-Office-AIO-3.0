@@ -25,10 +25,6 @@ Lo más increíble es que al momento de instalar cualquier producto de Microsoft
 |---|---|
 | <img width="676" height="574" alt="01" src="https://github.com/user-attachments/assets/a5b89b4b-aafd-4f81-8281-18ae3d771834" /> | <img width="533" height="482" alt="02" src="https://github.com/user-attachments/assets/df51cd17-d675-49f9-8657-d2664858e7e7" /> |
 
-**## 📥 Descarga**
-
-Descarga la última versión desde la sección **[Releases](https://github.com/Hellowen6060/OfficeInstaller/releases)**.
-
 **### Requisitos**
 
 - Windows 10 / 11 (64-bit)
@@ -37,9 +33,9 @@ Descarga la última versión desde la sección **[Releases](https://github.com/H
 - 4 GB de espacio en disco mínimo
 - Permisos de administrador
 
-**### Pasos**
+**📥 Pasos**
 
-1. Descarga el instalador desde [Releases](https://github.com/Hellowen6060/OfficeInstaller/releases)**
+1. Descarga la herramienta desde **[Releases](https://github.com/Hellowen6060/Microsoft-Office-AIO-3.0/releases/tag/v3.0.0)**.
 2. Descomprime su contenido y ejecuta `OfficeInstaller.exe` como administrador
 3. Sigue las instrucciones del asistente
 4. ¡Listo! Ya puedes usar Microsoft Office AIO
@@ -47,35 +43,48 @@ Descarga la última versión desde la sección **[Releases](https://github.com/H
 **BONUS:** Opcionalmente puedes usar Microsoft Activation Scripts (MAS) que lo puedes encontrar en la selección de versiones de Office.
 
 **📋 Plantillas disponibles**
+
 Esencial
-Word, Excel, PowerPoint
-Completa
+* Word, Excel, PowerPoint
+
+* Completa
 Todas las apps de Office Professional Plus
-Empresarial
+
+* Empresarial
 Word, Excel, PowerPoint, Outlook, Teams, OneDrive, OneNote
-Minimalista
+
+* Minimalista
 Solo Word y Excel
-Power User
+
+* Power User
 Todas las apps + Visio + Project
 
 **🌐 Idiomas soportados**
+
 Español (España/México), English (US/UK), Français, Deutsch, Italiano, Português, Русский, 中文, 日本語, 한국어, العربية, y 50+ idiomas más.
-📁 Estructura del proyecto
 
 **⚠️ Aviso importante**
+
 Esta aplicación es una herramienta de automatización que utiliza el Office Deployment Tool oficial de Microsoft. No incluye ni distribuye archivos de Office.
 Para usar Microsoft Office legalmente, debes contar con una licencia válida adquirida directamente de Microsoft o de un distribuidor autorizado.
 
 **📄 Licencia**
+
 Este proyecto está bajo la licencia MIT.
 
 **👨‍💻 Autor**
+
 Diego García
+
 GitHub: @Hellowen6060
+
 YouTube: @Diegonorutas
+
 Facebook: Dark66601
+
 TikTok: @diegogarciaramos6
 
 **🤝 Contribuciones**
+
 Las contribuciones son bienvenidas. Si encuentras un bug o tienes una sugerencia, abre un Issue.
 Desarrollado por Diego García - 2026
