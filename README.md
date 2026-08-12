@@ -6,7 +6,7 @@
 ![.NET](https://img.shields.io/badge/.NET-10.0-purple)
 
 Herramienta de instalación automatizada de Microsoft Office. Permite seleccionar entre diferentes versiones (365, 2024, 2021, 2019) y personalizar las aplicaciones a instalar de forma rápida y sencilla.
-Lo más increíble es que al momento de instalar cualquier producto de Microsoft Office, siempre será la versión más actualizada!!
+*Lo más increíble es que al momento de instalar cualquier producto de Microsoft Office, siempre será la versión más actualizada!!*
 
 **## ✨ Características**
 
